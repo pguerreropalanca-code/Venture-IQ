@@ -1,5 +1,7 @@
 # Venture Jury
 
+<img src="assets/logo.svg" alt="VentureIQ logo" width="120" />
+
 A portable Agent Skill for evaluating business ideas through five simulated judges: Critic, Visionary, Market Analyst, Commercial Strategist and Investor.
 
 ## Usage
